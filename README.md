@@ -7,7 +7,7 @@
 
 <p align="center"><b>Kareem</b> ·  💻 Software Engineer | Full-Stack .NET &amp; Angular Developer 
 </p>
-<p align="center"><a href="mailto:kikoahmed25@gmail.com"><img src="./assets/links/email.svg" alt="kikoahmed25@gmail.com" height="28"></a> <a href="https://www.facebook.com/karim.king.948/"><img src="./assets/links/facebook.svg" alt="Facebook" height="28"></a> <a href="https://www.instagram.com/kareem__25_/"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://www.linkedin.com/in/kareem-ahmed-99a775244/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://kareem-career-showcase.lovable.app/"><img src="./assets/links/pinterest.svg" alt="Pinterest" height="28"></a></p>
+<p align="center"><a href="https://kareem-career-showcase.lovable.app/"><img src="./assets/links/website.svg" alt="kareem-career-showcase.lovable.app" height="28"></a> <a href="mailto:kikoahmed25@gmail.com"><img src="./assets/links/email.svg" alt="kikoahmed25@gmail.com" height="28"></a> <a href="https://www.facebook.com/karim.king.948/"><img src="./assets/links/facebook.svg" alt="Facebook" height="28"></a> <a href="https://www.instagram.com/kareem__25_/"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://www.linkedin.com/in/kareem-ahmed-99a775244/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
 #### Telemetry
 
