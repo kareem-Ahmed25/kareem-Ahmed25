@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="130" height="28" viewBox="0 0 130 28">
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="28" viewBox="0 0 124 28">
   <defs>
-    <linearGradient id="heart" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FF7A18"/>
-      <stop offset="50%" stop-color="#FF3D81"/>
-      <stop offset="100%" stop-color="#4F6BFF"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF6A3D"/>
+      <stop offset="60%" stop-color="#FF3D81"/>
+      <stop offset="100%" stop-color="#7A5CFF"/>
     </linearGradient>
   </defs>
-  <rect width="130" height="28" rx="6" fill="#1a1a1a"/>
-  <g transform="translate(8,4) scale(0.8)">
-    <path d="M12 21s-7-4.6-9.5-9C.9 9 2.4 5.5 5.8 5.5c2 0 3.4 1.1 4.2 2.4.8-1.3 2.2-2.4 4.2-2.4 3.4 0 4.9 3.5 3.3 6.5C19 16.4 12 21 12 21z" fill="url(#heart)"/>
+  <rect width="124" height="28" rx="5" fill="url(#bg)"/>
+  <g transform="translate(14,5) scale(0.75)">
+    <path d="M12 21s-7-4.6-9.5-9C.9 9 2.4 5.5 5.8 5.5c2 0 3.4 1.1 4.2 2.4.8-1.3 2.2-2.4 4.2-2.4 3.4 0 4.9 3.5 3.3 6.5C19 16.4 12 21 12 21z" fill="#ffffff"/>
   </g>
-  <text x="34" y="19" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Portfolio</text>
+  <text x="40" y="18.5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#ffffff">Portfolio</text>
 </svg>
