@@ -36,7 +36,7 @@
   <sub>HTML</sub>
 - `MSN-02` **[Maktabty-BookStore](https://github.com/kareem-Ahmed25/Maktabty-BookStore)** · Full-featured online bookstore built with ASP.NET Core MVC (.NET 10): cart, Stripe checkout, order management, admin dashboard, Identity roles.  
   <sub>C#</sub>
-- `MSN-03` **[GymManagmentSystem](https://github.com/kareem-Ahmed25/GymManagmentSystem)**  
+- `MSN-03` **[GymManagmentSystem](https://github.com/kareem-Ahmed25/GymManagmentSystem)**  . A management system for a gym that handles members, trainers, membership plans and training sessions.
   <sub>CSS</sub>
 - `MSN-04` **[MovieApp_Angular](https://github.com/kareem-Ahmed25/MovieApp_Angular)**  
   <sub>TypeScript</sub>
