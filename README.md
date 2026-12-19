@@ -32,7 +32,9 @@
 
 #### Flight log
 
-- `MSN-01` **[FallDetection_Angular](https://github.com/kareem-Ahmed25/FallDetection_Angular)**  
+- `MSN-01` **[FallDetection_Angular](https://github.com/kareem-Ahmed25/FallDetection_Angular)** . The Angular front end of a fall-detection platform that alerts caregivers instantly when an elderly person falls, with interfaces for patients, caregivers and admins.
+
+
   <sub>HTML</sub>
 - `MSN-02` **[Maktabty-BookStore](https://github.com/kareem-Ahmed25/Maktabty-BookStore)** · Full-featured online bookstore built with ASP.NET Core MVC (.NET 10): cart, Stripe checkout, order management, admin dashboard, Identity roles.  
   <sub>C#</sub>
