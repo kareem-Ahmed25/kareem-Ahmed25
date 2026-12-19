@@ -40,7 +40,7 @@
   <sub>C#</sub>
 - `MSN-03` **[GymManagmentSystem](https://github.com/kareem-Ahmed25/GymManagmentSystem)**  . A management system for a gym that handles members, trainers, membership plans and training sessions.
   <sub>CSS</sub>
-- `MSN-04` **[MovieApp_Angular](https://github.com/kareem-Ahmed25/MovieApp_Angular)**  
+- `MSN-04` **[MovieApp_Angular](https://github.com/kareem-Ahmed25/MovieApp_Angular)**  . A movie browser with pages for movies, TV series, people and upcoming titles, each with its own details view.
   <sub>TypeScript</sub>
 
 <p align="center">
